@@ -1,0 +1,1455 @@
+{
+  "users": [
+    {
+      "_id": "admin123",
+      "username": "admin",
+      "password": "123",
+      "role": "admin",
+      "skills": []
+    },
+    {
+      "_id": "1769675488031",
+      "username": "Rahul",
+      "password": "123",
+      "role": "student",
+      "skills": [],
+      "resumeUrl": "",
+      "location": "mumbai"
+    },
+    {
+      "_id": "1769675697473",
+      "username": "boss",
+      "password": "abcd",
+      "role": "admin",
+      "skills": [],
+      "resumeUrl": ""
+    }
+  ],
+  "jobs": [
+    {
+      "title": "Software Engineer",
+      "company": "Google",
+      "location": "Bangalore",
+      "salary": "₹15,00,000",
+      "_id": "1769675802484",
+      "datePosted": "2026-01-29T08:36:42.484Z"
+    },
+    {
+      "title": "Frontend Developer",
+      "company": "Microsoft",
+      "location": "Pune",
+      "salary": "₹10,00,000",
+      "_id": "1769676307514",
+      "datePosted": "2026-01-29T08:45:07.515Z"
+    },
+    {
+      "_id": "grqbfacw4",
+      "title": "Software Engineer",
+      "company": "Google",
+      "location": "London",
+      "salary": "₹8,00,000",
+      "description": "We are looking for a talented Software Engineer to join our team at Google.",
+      "skillsRequired": [
+        "react",
+        "node",
+        "javascript"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "134c1bsgw",
+      "title": "Software Engineer",
+      "company": "Infosys",
+      "location": "London",
+      "salary": "₹15,00,000",
+      "description": "We are looking for a talented Software Engineer to join our team at Infosys.",
+      "skillsRequired": [
+        "aws",
+        "docker",
+        "kubernetes"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "7mv6wbb91",
+      "title": "DevOps Engineer",
+      "company": "Amazon",
+      "location": "Mumbai",
+      "salary": "₹7,00,000",
+      "description": "We are looking for a talented DevOps Engineer to join our team at Amazon.",
+      "skillsRequired": [
+        "python",
+        "machine learning",
+        "tensorflow"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "t5qyy6hr9",
+      "title": "DevOps Engineer",
+      "company": "Tesla",
+      "location": "Hyderabad",
+      "salary": "₹20,00,000",
+      "description": "We are looking for a talented DevOps Engineer to join our team at Tesla.",
+      "skillsRequired": [
+        "python",
+        "machine learning",
+        "tensorflow"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "spk9g3ng6",
+      "title": "Product Manager",
+      "company": "Tesla",
+      "location": "Delhi",
+      "salary": "₹6,00,000",
+      "description": "We are looking for a talented Product Manager to join our team at Tesla.",
+      "skillsRequired": [
+        "react",
+        "node",
+        "javascript"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "x9no44o9h",
+      "title": "DevOps Engineer",
+      "company": "Netflix",
+      "location": "Pune",
+      "salary": "₹15,00,000",
+      "description": "We are looking for a talented DevOps Engineer to join our team at Netflix.",
+      "skillsRequired": [
+        "html",
+        "css",
+        "figma"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "ecyydsk0e",
+      "title": "Software Engineer",
+      "company": "Microsoft",
+      "location": "Remote",
+      "salary": "₹23,00,000",
+      "description": "We are looking for a talented Software Engineer to join our team at Microsoft.",
+      "skillsRequired": [
+        "java",
+        "spring boot",
+        "sql"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "dro4bnvyq",
+      "title": "Software Engineer",
+      "company": "Netflix",
+      "location": "Mumbai",
+      "salary": "₹19,00,000",
+      "description": "We are looking for a talented Software Engineer to join our team at Netflix.",
+      "skillsRequired": [
+        "react",
+        "node",
+        "javascript"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "zukocpnp0",
+      "title": "AI Researcher",
+      "company": "ISRO",
+      "location": "Mumbai",
+      "salary": "₹17,00,000",
+      "description": "We are looking for a talented AI Researcher to join our team at ISRO.",
+      "skillsRequired": [
+        "react",
+        "node",
+        "javascript"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "gctiz8n3d",
+      "title": "Cyber Security Analyst",
+      "company": "Infosys",
+      "location": "San Francisco",
+      "salary": "₹14,00,000",
+      "description": "We are looking for a talented Cyber Security Analyst to join our team at Infosys.",
+      "skillsRequired": [
+        "html",
+        "css",
+        "figma"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "um7m56nib",
+      "title": "Data Scientist",
+      "company": "Amazon",
+      "location": "Pune",
+      "salary": "₹22,00,000",
+      "description": "We are looking for a talented Data Scientist to join our team at Amazon.",
+      "skillsRequired": [
+        "react",
+        "node",
+        "javascript"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "exrjty7mm",
+      "title": "Software Engineer",
+      "company": "Google",
+      "location": "Hyderabad",
+      "salary": "₹22,00,000",
+      "description": "We are looking for a talented Software Engineer to join our team at Google.",
+      "skillsRequired": [
+        "java",
+        "spring boot",
+        "sql"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "5mnldhmom",
+      "title": "Software Engineer",
+      "company": "Amazon",
+      "location": "Pune",
+      "salary": "₹13,00,000",
+      "description": "We are looking for a talented Software Engineer to join our team at Amazon.",
+      "skillsRequired": [
+        "html",
+        "css",
+        "figma"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "asukns6gp",
+      "title": "Data Scientist",
+      "company": "Microsoft",
+      "location": "Pune",
+      "salary": "₹5,00,000",
+      "description": "We are looking for a talented Data Scientist to join our team at Microsoft.",
+      "skillsRequired": [
+        "python",
+        "machine learning",
+        "tensorflow"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "ufa84yawb",
+      "title": "Cyber Security Analyst",
+      "company": "Infosys",
+      "location": "Remote",
+      "salary": "₹18,00,000",
+      "description": "We are looking for a talented Cyber Security Analyst to join our team at Infosys.",
+      "skillsRequired": [
+        "react",
+        "node",
+        "javascript"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "5thmq8hdg",
+      "title": "DevOps Engineer",
+      "company": "Netflix",
+      "location": "Delhi",
+      "salary": "₹22,00,000",
+      "description": "We are looking for a talented DevOps Engineer to join our team at Netflix.",
+      "skillsRequired": [
+        "react",
+        "node",
+        "javascript"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "5ojmyy8eb",
+      "title": "Product Manager",
+      "company": "Tesla",
+      "location": "London",
+      "salary": "₹5,00,000",
+      "description": "We are looking for a talented Product Manager to join our team at Tesla.",
+      "skillsRequired": [
+        "react",
+        "node",
+        "javascript"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "jqn2jasm5",
+      "title": "Product Manager",
+      "company": "SpaceX",
+      "location": "Pune",
+      "salary": "₹15,00,000",
+      "description": "We are looking for a talented Product Manager to join our team at SpaceX.",
+      "skillsRequired": [
+        "react",
+        "node",
+        "javascript"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "6cs5v9wbh",
+      "title": "Data Scientist",
+      "company": "Netflix",
+      "location": "Hyderabad",
+      "salary": "₹12,00,000",
+      "description": "We are looking for a talented Data Scientist to join our team at Netflix.",
+      "skillsRequired": [
+        "python",
+        "machine learning",
+        "tensorflow"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "cy6eve7g5",
+      "title": "Cyber Security Analyst",
+      "company": "Infosys",
+      "location": "Hyderabad",
+      "salary": "₹9,00,000",
+      "description": "We are looking for a talented Cyber Security Analyst to join our team at Infosys.",
+      "skillsRequired": [
+        "python",
+        "machine learning",
+        "tensorflow"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "wrjvwupsh",
+      "title": "Product Manager",
+      "company": "Tesla",
+      "location": "Remote",
+      "salary": "₹5,00,000",
+      "description": "We are looking for a talented Product Manager to join our team at Tesla.",
+      "skillsRequired": [
+        "python",
+        "machine learning",
+        "tensorflow"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "5gas748u0",
+      "title": "AI Researcher",
+      "company": "SpaceX",
+      "location": "Pune",
+      "salary": "₹8,00,000",
+      "description": "We are looking for a talented AI Researcher to join our team at SpaceX.",
+      "skillsRequired": [
+        "react",
+        "node",
+        "javascript"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "dud0ydbps",
+      "title": "Product Manager",
+      "company": "Netflix",
+      "location": "Delhi",
+      "salary": "₹24,00,000",
+      "description": "We are looking for a talented Product Manager to join our team at Netflix.",
+      "skillsRequired": [
+        "aws",
+        "docker",
+        "kubernetes"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "q1g03u94p",
+      "title": "DevOps Engineer",
+      "company": "Netflix",
+      "location": "Remote",
+      "salary": "₹22,00,000",
+      "description": "We are looking for a talented DevOps Engineer to join our team at Netflix.",
+      "skillsRequired": [
+        "html",
+        "css",
+        "figma"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "ogci51fbx",
+      "title": "Software Engineer",
+      "company": "ISRO",
+      "location": "Bangalore",
+      "salary": "₹8,00,000",
+      "description": "We are looking for a talented Software Engineer to join our team at ISRO.",
+      "skillsRequired": [
+        "react",
+        "node",
+        "javascript"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "0pone6h6v",
+      "title": "Product Manager",
+      "company": "ISRO",
+      "location": "Mumbai",
+      "salary": "₹20,00,000",
+      "description": "We are looking for a talented Product Manager to join our team at ISRO.",
+      "skillsRequired": [
+        "aws",
+        "docker",
+        "kubernetes"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "vlhwgt9az",
+      "title": "DevOps Engineer",
+      "company": "Google",
+      "location": "Delhi",
+      "salary": "₹10,00,000",
+      "description": "We are looking for a talented DevOps Engineer to join our team at Google.",
+      "skillsRequired": [
+        "java",
+        "spring boot",
+        "sql"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "d1xgcqjd9",
+      "title": "Software Engineer",
+      "company": "Amazon",
+      "location": "Pune",
+      "salary": "₹5,00,000",
+      "description": "We are looking for a talented Software Engineer to join our team at Amazon.",
+      "skillsRequired": [
+        "react",
+        "node",
+        "javascript"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "se05ftkde",
+      "title": "AI Researcher",
+      "company": "Microsoft",
+      "location": "Pune",
+      "salary": "₹6,00,000",
+      "description": "We are looking for a talented AI Researcher to join our team at Microsoft.",
+      "skillsRequired": [
+        "python",
+        "machine learning",
+        "tensorflow"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "m86671ke1",
+      "title": "AI Researcher",
+      "company": "Google",
+      "location": "Delhi",
+      "salary": "₹23,00,000",
+      "description": "We are looking for a talented AI Researcher to join our team at Google.",
+      "skillsRequired": [
+        "html",
+        "css",
+        "figma"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "d7lddgz3w",
+      "title": "AI Researcher",
+      "company": "Tesla",
+      "location": "Remote",
+      "salary": "₹11,00,000",
+      "description": "We are looking for a talented AI Researcher to join our team at Tesla.",
+      "skillsRequired": [
+        "aws",
+        "docker",
+        "kubernetes"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "eq5tkpbiv",
+      "title": "Product Manager",
+      "company": "Tesla",
+      "location": "Delhi",
+      "salary": "₹19,00,000",
+      "description": "We are looking for a talented Product Manager to join our team at Tesla.",
+      "skillsRequired": [
+        "aws",
+        "docker",
+        "kubernetes"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "fzmbstnhk",
+      "title": "Software Engineer",
+      "company": "ISRO",
+      "location": "San Francisco",
+      "salary": "₹12,00,000",
+      "description": "We are looking for a talented Software Engineer to join our team at ISRO.",
+      "skillsRequired": [
+        "aws",
+        "docker",
+        "kubernetes"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "uher4r3gl",
+      "title": "Cyber Security Analyst",
+      "company": "Infosys",
+      "location": "Bangalore",
+      "salary": "₹18,00,000",
+      "description": "We are looking for a talented Cyber Security Analyst to join our team at Infosys.",
+      "skillsRequired": [
+        "aws",
+        "docker",
+        "kubernetes"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "rwdmn81om",
+      "title": "DevOps Engineer",
+      "company": "TCS",
+      "location": "Pune",
+      "salary": "₹8,00,000",
+      "description": "We are looking for a talented DevOps Engineer to join our team at TCS.",
+      "skillsRequired": [
+        "react",
+        "node",
+        "javascript"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "nxpbp2tmc",
+      "title": "DevOps Engineer",
+      "company": "TCS",
+      "location": "Pune",
+      "salary": "₹22,00,000",
+      "description": "We are looking for a talented DevOps Engineer to join our team at TCS.",
+      "skillsRequired": [
+        "java",
+        "spring boot",
+        "sql"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "vh4hn9au5",
+      "title": "Product Manager",
+      "company": "SpaceX",
+      "location": "Remote",
+      "salary": "₹10,00,000",
+      "description": "We are looking for a talented Product Manager to join our team at SpaceX.",
+      "skillsRequired": [
+        "react",
+        "node",
+        "javascript"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "t91vde6z2",
+      "title": "Product Manager",
+      "company": "Infosys",
+      "location": "Pune",
+      "salary": "₹18,00,000",
+      "description": "We are looking for a talented Product Manager to join our team at Infosys.",
+      "skillsRequired": [
+        "html",
+        "css",
+        "figma"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "095svyz9k",
+      "title": "Product Manager",
+      "company": "Infosys",
+      "location": "London",
+      "salary": "₹18,00,000",
+      "description": "We are looking for a talented Product Manager to join our team at Infosys.",
+      "skillsRequired": [
+        "java",
+        "spring boot",
+        "sql"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "3n24mlgx4",
+      "title": "DevOps Engineer",
+      "company": "Amazon",
+      "location": "Mumbai",
+      "salary": "₹10,00,000",
+      "description": "We are looking for a talented DevOps Engineer to join our team at Amazon.",
+      "skillsRequired": [
+        "html",
+        "css",
+        "figma"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "9ampr1l7f",
+      "title": "Data Scientist",
+      "company": "Infosys",
+      "location": "London",
+      "salary": "₹13,00,000",
+      "description": "We are looking for a talented Data Scientist to join our team at Infosys.",
+      "skillsRequired": [
+        "aws",
+        "docker",
+        "kubernetes"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "2efj235bw",
+      "title": "Cyber Security Analyst",
+      "company": "Tesla",
+      "location": "Hyderabad",
+      "salary": "₹10,00,000",
+      "description": "We are looking for a talented Cyber Security Analyst to join our team at Tesla.",
+      "skillsRequired": [
+        "aws",
+        "docker",
+        "kubernetes"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "o0ayqeg5w",
+      "title": "Software Engineer",
+      "company": "Google",
+      "location": "San Francisco",
+      "salary": "₹6,00,000",
+      "description": "We are looking for a talented Software Engineer to join our team at Google.",
+      "skillsRequired": [
+        "python",
+        "machine learning",
+        "tensorflow"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "bu08f06rs",
+      "title": "Software Engineer",
+      "company": "Amazon",
+      "location": "Hyderabad",
+      "salary": "₹11,00,000",
+      "description": "We are looking for a talented Software Engineer to join our team at Amazon.",
+      "skillsRequired": [
+        "html",
+        "css",
+        "figma"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "chuzg9fui",
+      "title": "Data Scientist",
+      "company": "Tesla",
+      "location": "London",
+      "salary": "₹20,00,000",
+      "description": "We are looking for a talented Data Scientist to join our team at Tesla.",
+      "skillsRequired": [
+        "aws",
+        "docker",
+        "kubernetes"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "tmoc2zzai",
+      "title": "Software Engineer",
+      "company": "TCS",
+      "location": "Mumbai",
+      "salary": "₹7,00,000",
+      "description": "We are looking for a talented Software Engineer to join our team at TCS.",
+      "skillsRequired": [
+        "python",
+        "machine learning",
+        "tensorflow"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "3fnkejnkp",
+      "title": "AI Researcher",
+      "company": "Netflix",
+      "location": "San Francisco",
+      "salary": "₹18,00,000",
+      "description": "We are looking for a talented AI Researcher to join our team at Netflix.",
+      "skillsRequired": [
+        "aws",
+        "docker",
+        "kubernetes"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "5wkrfmlv5",
+      "title": "Product Manager",
+      "company": "Infosys",
+      "location": "Pune",
+      "salary": "₹20,00,000",
+      "description": "We are looking for a talented Product Manager to join our team at Infosys.",
+      "skillsRequired": [
+        "html",
+        "css",
+        "figma"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "2f88c1g9x",
+      "title": "Data Scientist",
+      "company": "Netflix",
+      "location": "Bangalore",
+      "salary": "₹24,00,000",
+      "description": "We are looking for a talented Data Scientist to join our team at Netflix.",
+      "skillsRequired": [
+        "react",
+        "node",
+        "javascript"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "ylhf6tdcz",
+      "title": "Product Manager",
+      "company": "Amazon",
+      "location": "San Francisco",
+      "salary": "₹22,00,000",
+      "description": "We are looking for a talented Product Manager to join our team at Amazon.",
+      "skillsRequired": [
+        "react",
+        "node",
+        "javascript"
+      ],
+      "datePosted": "2026-01-29T08:52:20.171Z"
+    },
+    {
+      "_id": "h6se2j4lu",
+      "title": "Software Engineer",
+      "company": "SpaceX",
+      "location": "Mumbai",
+      "salary": "₹17,00,000",
+      "description": "We are looking for a talented Software Engineer to join our team at SpaceX.",
+      "skillsRequired": [
+        "python",
+        "machine learning",
+        "tensorflow"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "3cr0mndsj",
+      "title": "AI Researcher",
+      "company": "TCS",
+      "location": "Mumbai",
+      "salary": "₹8,00,000",
+      "description": "We are looking for a talented AI Researcher to join our team at TCS.",
+      "skillsRequired": [
+        "react",
+        "node",
+        "javascript"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "ylal74zuy",
+      "title": "Software Engineer",
+      "company": "TCS",
+      "location": "San Francisco",
+      "salary": "₹16,00,000",
+      "description": "We are looking for a talented Software Engineer to join our team at TCS.",
+      "skillsRequired": [
+        "aws",
+        "docker",
+        "kubernetes"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "gds5512tr",
+      "title": "Cyber Security Analyst",
+      "company": "Tesla",
+      "location": "Mumbai",
+      "salary": "₹8,00,000",
+      "description": "We are looking for a talented Cyber Security Analyst to join our team at Tesla.",
+      "skillsRequired": [
+        "aws",
+        "docker",
+        "kubernetes"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "fw1lzhc36",
+      "title": "Product Manager",
+      "company": "Adobe",
+      "location": "Pune",
+      "salary": "₹24,00,000",
+      "description": "We are looking for a talented Product Manager to join our team at Adobe.",
+      "skillsRequired": [
+        "python",
+        "machine learning",
+        "tensorflow"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "2typcynez",
+      "title": "AI Researcher",
+      "company": "Microsoft",
+      "location": "Bangalore",
+      "salary": "₹17,00,000",
+      "description": "We are looking for a talented AI Researcher to join our team at Microsoft.",
+      "skillsRequired": [
+        "java",
+        "spring boot",
+        "sql"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "ppvw0gnox",
+      "title": "Product Manager",
+      "company": "Amazon",
+      "location": "Remote",
+      "salary": "₹19,00,000",
+      "description": "We are looking for a talented Product Manager to join our team at Amazon.",
+      "skillsRequired": [
+        "html",
+        "css",
+        "figma"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "2jsqhtpn3",
+      "title": "Product Manager",
+      "company": "TCS",
+      "location": "Hyderabad",
+      "salary": "₹10,00,000",
+      "description": "We are looking for a talented Product Manager to join our team at TCS.",
+      "skillsRequired": [
+        "aws",
+        "docker",
+        "kubernetes"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "ndr1s91rd",
+      "title": "Software Engineer",
+      "company": "SpaceX",
+      "location": "London",
+      "salary": "₹16,00,000",
+      "description": "We are looking for a talented Software Engineer to join our team at SpaceX.",
+      "skillsRequired": [
+        "java",
+        "spring boot",
+        "sql"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "utw6zpjvi",
+      "title": "Cyber Security Analyst",
+      "company": "Amazon",
+      "location": "Mumbai",
+      "salary": "₹9,00,000",
+      "description": "We are looking for a talented Cyber Security Analyst to join our team at Amazon.",
+      "skillsRequired": [
+        "python",
+        "machine learning",
+        "tensorflow"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "fds85vbrl",
+      "title": "Software Engineer",
+      "company": "Microsoft",
+      "location": "Mumbai",
+      "salary": "₹10,00,000",
+      "description": "We are looking for a talented Software Engineer to join our team at Microsoft.",
+      "skillsRequired": [
+        "java",
+        "spring boot",
+        "sql"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "n6ts1fikq",
+      "title": "Data Scientist",
+      "company": "Microsoft",
+      "location": "Delhi",
+      "salary": "₹11,00,000",
+      "description": "We are looking for a talented Data Scientist to join our team at Microsoft.",
+      "skillsRequired": [
+        "aws",
+        "docker",
+        "kubernetes"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "cfow8a3sg",
+      "title": "AI Researcher",
+      "company": "Infosys",
+      "location": "Bangalore",
+      "salary": "₹14,00,000",
+      "description": "We are looking for a talented AI Researcher to join our team at Infosys.",
+      "skillsRequired": [
+        "java",
+        "spring boot",
+        "sql"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "qwj1l0dfo",
+      "title": "AI Researcher",
+      "company": "Tesla",
+      "location": "Pune",
+      "salary": "₹22,00,000",
+      "description": "We are looking for a talented AI Researcher to join our team at Tesla.",
+      "skillsRequired": [
+        "aws",
+        "docker",
+        "kubernetes"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "d46sgj16w",
+      "title": "AI Researcher",
+      "company": "SpaceX",
+      "location": "Remote",
+      "salary": "₹20,00,000",
+      "description": "We are looking for a talented AI Researcher to join our team at SpaceX.",
+      "skillsRequired": [
+        "react",
+        "node",
+        "javascript"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "76g8zxrx6",
+      "title": "AI Researcher",
+      "company": "Infosys",
+      "location": "Pune",
+      "salary": "₹5,00,000",
+      "description": "We are looking for a talented AI Researcher to join our team at Infosys.",
+      "skillsRequired": [
+        "java",
+        "spring boot",
+        "sql"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "kegrsz76l",
+      "title": "DevOps Engineer",
+      "company": "Netflix",
+      "location": "Hyderabad",
+      "salary": "₹8,00,000",
+      "description": "We are looking for a talented DevOps Engineer to join our team at Netflix.",
+      "skillsRequired": [
+        "aws",
+        "docker",
+        "kubernetes"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "i7tp7m2kx",
+      "title": "Product Manager",
+      "company": "Netflix",
+      "location": "Hyderabad",
+      "salary": "₹24,00,000",
+      "description": "We are looking for a talented Product Manager to join our team at Netflix.",
+      "skillsRequired": [
+        "java",
+        "spring boot",
+        "sql"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "m8uy9x44o",
+      "title": "DevOps Engineer",
+      "company": "Infosys",
+      "location": "San Francisco",
+      "salary": "₹15,00,000",
+      "description": "We are looking for a talented DevOps Engineer to join our team at Infosys.",
+      "skillsRequired": [
+        "java",
+        "spring boot",
+        "sql"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "vb08kjlc9",
+      "title": "Product Manager",
+      "company": "Infosys",
+      "location": "Bangalore",
+      "salary": "₹9,00,000",
+      "description": "We are looking for a talented Product Manager to join our team at Infosys.",
+      "skillsRequired": [
+        "react",
+        "node",
+        "javascript"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "77kaesaxk",
+      "title": "AI Researcher",
+      "company": "ISRO",
+      "location": "Pune",
+      "salary": "₹23,00,000",
+      "description": "We are looking for a talented AI Researcher to join our team at ISRO.",
+      "skillsRequired": [
+        "java",
+        "spring boot",
+        "sql"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "lifbz5dkg",
+      "title": "Cyber Security Analyst",
+      "company": "SpaceX",
+      "location": "London",
+      "salary": "₹22,00,000",
+      "description": "We are looking for a talented Cyber Security Analyst to join our team at SpaceX.",
+      "skillsRequired": [
+        "java",
+        "spring boot",
+        "sql"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "lwfk2d77g",
+      "title": "Data Scientist",
+      "company": "Infosys",
+      "location": "London",
+      "salary": "₹21,00,000",
+      "description": "We are looking for a talented Data Scientist to join our team at Infosys.",
+      "skillsRequired": [
+        "java",
+        "spring boot",
+        "sql"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "jt2wboycg",
+      "title": "AI Researcher",
+      "company": "ISRO",
+      "location": "Mumbai",
+      "salary": "₹18,00,000",
+      "description": "We are looking for a talented AI Researcher to join our team at ISRO.",
+      "skillsRequired": [
+        "html",
+        "css",
+        "figma"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "2hxrq8m6x",
+      "title": "Cyber Security Analyst",
+      "company": "TCS",
+      "location": "Remote",
+      "salary": "₹6,00,000",
+      "description": "We are looking for a talented Cyber Security Analyst to join our team at TCS.",
+      "skillsRequired": [
+        "react",
+        "node",
+        "javascript"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "a5exonsy2",
+      "title": "AI Researcher",
+      "company": "Infosys",
+      "location": "Mumbai",
+      "salary": "₹15,00,000",
+      "description": "We are looking for a talented AI Researcher to join our team at Infosys.",
+      "skillsRequired": [
+        "java",
+        "spring boot",
+        "sql"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "csnfv3g8y",
+      "title": "Data Scientist",
+      "company": "Amazon",
+      "location": "San Francisco",
+      "salary": "₹17,00,000",
+      "description": "We are looking for a talented Data Scientist to join our team at Amazon.",
+      "skillsRequired": [
+        "react",
+        "node",
+        "javascript"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "grygpoy7u",
+      "title": "Cyber Security Analyst",
+      "company": "Infosys",
+      "location": "San Francisco",
+      "salary": "₹24,00,000",
+      "description": "We are looking for a talented Cyber Security Analyst to join our team at Infosys.",
+      "skillsRequired": [
+        "html",
+        "css",
+        "figma"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "fbhwrn7jt",
+      "title": "AI Researcher",
+      "company": "Microsoft",
+      "location": "Pune",
+      "salary": "₹12,00,000",
+      "description": "We are looking for a talented AI Researcher to join our team at Microsoft.",
+      "skillsRequired": [
+        "react",
+        "node",
+        "javascript"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "91gp5gv5h",
+      "title": "Product Manager",
+      "company": "Netflix",
+      "location": "Mumbai",
+      "salary": "₹12,00,000",
+      "description": "We are looking for a talented Product Manager to join our team at Netflix.",
+      "skillsRequired": [
+        "html",
+        "css",
+        "figma"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "86jcd6eq0",
+      "title": "AI Researcher",
+      "company": "Microsoft",
+      "location": "San Francisco",
+      "salary": "₹18,00,000",
+      "description": "We are looking for a talented AI Researcher to join our team at Microsoft.",
+      "skillsRequired": [
+        "aws",
+        "docker",
+        "kubernetes"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "ieg3bxmut",
+      "title": "Software Engineer",
+      "company": "Microsoft",
+      "location": "Mumbai",
+      "salary": "₹15,00,000",
+      "description": "We are looking for a talented Software Engineer to join our team at Microsoft.",
+      "skillsRequired": [
+        "react",
+        "node",
+        "javascript"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "oyl2s4yag",
+      "title": "Data Scientist",
+      "company": "SpaceX",
+      "location": "Bangalore",
+      "salary": "₹19,00,000",
+      "description": "We are looking for a talented Data Scientist to join our team at SpaceX.",
+      "skillsRequired": [
+        "aws",
+        "docker",
+        "kubernetes"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "6ri4x4aqa",
+      "title": "Cyber Security Analyst",
+      "company": "TCS",
+      "location": "London",
+      "salary": "₹24,00,000",
+      "description": "We are looking for a talented Cyber Security Analyst to join our team at TCS.",
+      "skillsRequired": [
+        "react",
+        "node",
+        "javascript"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "fsu5zo6v6",
+      "title": "DevOps Engineer",
+      "company": "Tesla",
+      "location": "Bangalore",
+      "salary": "₹23,00,000",
+      "description": "We are looking for a talented DevOps Engineer to join our team at Tesla.",
+      "skillsRequired": [
+        "html",
+        "css",
+        "figma"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "07ql6zurd",
+      "title": "Product Manager",
+      "company": "Google",
+      "location": "London",
+      "salary": "₹9,00,000",
+      "description": "We are looking for a talented Product Manager to join our team at Google.",
+      "skillsRequired": [
+        "java",
+        "spring boot",
+        "sql"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "zp03ppv0r",
+      "title": "DevOps Engineer",
+      "company": "Amazon",
+      "location": "London",
+      "salary": "₹21,00,000",
+      "description": "We are looking for a talented DevOps Engineer to join our team at Amazon.",
+      "skillsRequired": [
+        "html",
+        "css",
+        "figma"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "ba6f15u4e",
+      "title": "DevOps Engineer",
+      "company": "TCS",
+      "location": "Mumbai",
+      "salary": "₹21,00,000",
+      "description": "We are looking for a talented DevOps Engineer to join our team at TCS.",
+      "skillsRequired": [
+        "python",
+        "machine learning",
+        "tensorflow"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "33j5a5p8j",
+      "title": "Data Scientist",
+      "company": "Adobe",
+      "location": "Delhi",
+      "salary": "₹18,00,000",
+      "description": "We are looking for a talented Data Scientist to join our team at Adobe.",
+      "skillsRequired": [
+        "html",
+        "css",
+        "figma"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "hcgiwzkll",
+      "title": "Data Scientist",
+      "company": "ISRO",
+      "location": "London",
+      "salary": "₹13,00,000",
+      "description": "We are looking for a talented Data Scientist to join our team at ISRO.",
+      "skillsRequired": [
+        "python",
+        "machine learning",
+        "tensorflow"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "u6yxl16i0",
+      "title": "Cyber Security Analyst",
+      "company": "Amazon",
+      "location": "Mumbai",
+      "salary": "₹17,00,000",
+      "description": "We are looking for a talented Cyber Security Analyst to join our team at Amazon.",
+      "skillsRequired": [
+        "html",
+        "css",
+        "figma"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "3fsfg4jvd",
+      "title": "DevOps Engineer",
+      "company": "Amazon",
+      "location": "Bangalore",
+      "salary": "₹14,00,000",
+      "description": "We are looking for a talented DevOps Engineer to join our team at Amazon.",
+      "skillsRequired": [
+        "java",
+        "spring boot",
+        "sql"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "nv6tn6kd0",
+      "title": "AI Researcher",
+      "company": "Google",
+      "location": "Mumbai",
+      "salary": "₹24,00,000",
+      "description": "We are looking for a talented AI Researcher to join our team at Google.",
+      "skillsRequired": [
+        "react",
+        "node",
+        "javascript"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "13cbe4y3f",
+      "title": "AI Researcher",
+      "company": "Adobe",
+      "location": "Delhi",
+      "salary": "₹19,00,000",
+      "description": "We are looking for a talented AI Researcher to join our team at Adobe.",
+      "skillsRequired": [
+        "aws",
+        "docker",
+        "kubernetes"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "us2m2r3w1",
+      "title": "Cyber Security Analyst",
+      "company": "SpaceX",
+      "location": "Delhi",
+      "salary": "₹20,00,000",
+      "description": "We are looking for a talented Cyber Security Analyst to join our team at SpaceX.",
+      "skillsRequired": [
+        "java",
+        "spring boot",
+        "sql"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "8jh1hdbxg",
+      "title": "AI Researcher",
+      "company": "Tesla",
+      "location": "Delhi",
+      "salary": "₹13,00,000",
+      "description": "We are looking for a talented AI Researcher to join our team at Tesla.",
+      "skillsRequired": [
+        "aws",
+        "docker",
+        "kubernetes"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "is54jz88q",
+      "title": "Software Engineer",
+      "company": "ISRO",
+      "location": "Hyderabad",
+      "salary": "₹21,00,000",
+      "description": "We are looking for a talented Software Engineer to join our team at ISRO.",
+      "skillsRequired": [
+        "aws",
+        "docker",
+        "kubernetes"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "bwkdpeyh2",
+      "title": "DevOps Engineer",
+      "company": "Adobe",
+      "location": "Pune",
+      "salary": "₹17,00,000",
+      "description": "We are looking for a talented DevOps Engineer to join our team at Adobe.",
+      "skillsRequired": [
+        "python",
+        "machine learning",
+        "tensorflow"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "suy2pgnfb",
+      "title": "Data Scientist",
+      "company": "Microsoft",
+      "location": "San Francisco",
+      "salary": "₹12,00,000",
+      "description": "We are looking for a talented Data Scientist to join our team at Microsoft.",
+      "skillsRequired": [
+        "react",
+        "node",
+        "javascript"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    },
+    {
+      "_id": "ow682xsje",
+      "title": "DevOps Engineer",
+      "company": "Netflix",
+      "location": "London",
+      "salary": "₹5,00,000",
+      "description": "We are looking for a talented DevOps Engineer to join our team at Netflix.",
+      "skillsRequired": [
+        "aws",
+        "docker",
+        "kubernetes"
+      ],
+      "datePosted": "2026-01-29T09:14:26.672Z"
+    }
+  ],
+  "applications": [
+    {
+      "_id": "1769677151333",
+      "jobTitle": "Data Scientist",
+      "company": "Netflix",
+      "status": "Applied",
+      "date": "2026-01-29T08:59:11.336Z"
+    }
+  ]
+}
